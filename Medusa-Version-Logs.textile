@@ -1,6 +1,11 @@
 
 * Medusa 版本日志记录
 
+v 2.3.8 20191227
+1.提取baseService和baseServiceImpl到框架内部
+2.xml生成时候对int unsign的类型处理
+3.调整部分代码的格式
+
 v 2.3.7 20190905
 1.优化uuid插入时去掉中间生成的横杠
 2.优化interceptor代码
