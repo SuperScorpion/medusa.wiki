@@ -1,6 +1,12 @@
 
 * Medusa 版本日志记录
 
+v 3.0.0 2020.04.25
+1.新增了多条件查询时的lambda形式
+2.代码生成部分代码改动
+3.调整部分代码的名称
+4.修改了README文档
+
 v 2.3.8 20191227
 1.提取baseService和baseServiceImpl到框架内部
 2.xml生成时候对int unsign的类型处理
