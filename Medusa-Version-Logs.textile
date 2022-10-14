@@ -2,10 +2,10 @@
 * Medusa 版本日志记录
 
 v 3.2.1 2022.10.13
-1.新增mrs构造条件参数的groupby和orderby
+1.新增mrs构造条件参数的groupBy和orderBy
 2.新增lamdda获取字段名时的弱缓存
-3.去除mrs条件的string类型
-
+3.废弃mrs条件的入参string类型
+4.变更mrs的一些方法名称
 
 v 3.2.0 2022.10.08
 1.去除非lambda字段选择相关方法
