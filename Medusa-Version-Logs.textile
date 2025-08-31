@@ -1,5 +1,6 @@
 
 * Medusa 版本日志记录
+
 v 3.2.9 2025.08.30
 1.生成代码模块 去除内置生成 统一ftl生成
 2.生成代码模块 yml生成配置driver更改为driver-class-name
