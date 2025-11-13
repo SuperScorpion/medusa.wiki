@@ -1,6 +1,13 @@
 
 * Medusa 版本日志记录
 
+v 3.3.0 2025.11.12
+1.新增通用分页插件功能 Pager.startPage
+2.修复正则表达式替换时的大小写不敏感bug
+3.修复方法名称替换时的bug
+4.新增threadlocal缓存统一finally回收
+
+
 v 3.2.9 2025.08.30
 1.生成代码模块 去除内置生成 统一ftl生成
 2.生成代码模块 yml生成配置driver更改为driver-class-name
